@@ -16,9 +16,11 @@ date-check strip separating 3 December stories from earlier ones.
 node main.ts   # writes /output/entry.png (or $MAKEFUN_OUTPUT_DIR/entry.png)
 ```
 
-The picture ships in the repo as `entry.png.b64` (base64 text); `main.ts` decodes it to the
-PNG the judge sees: 1024×1024, under the 1 MiB gate cap. Every story occurred or was first
-reported on 3 December 2026 in some time zone; sources are printed on the image itself.
+The picture ships in the repo as `entry.png` (1024×1024, 210 KB — under the 1 MiB gate cap);
+`main.ts` copies it to the output path and verifies its PNG header and dimensions as it
+delivers it. Every story occurred or was first reported on 3 December 2026 in some time
+zone; sources are printed on the image itself, and each story carries a status tag —
+CONFIRMED (two or more outlets), OFFICIAL (agency or data), REPORTED (aid tally) or CLAIM.
 
 ---
 
